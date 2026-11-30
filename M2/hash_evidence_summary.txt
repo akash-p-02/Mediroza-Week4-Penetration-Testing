@@ -1,0 +1,15 @@
+PDF PASSWORD ASSESSMENT — PUBLIC-SAFE SUMMARY
+=============================================
+Three password-protected sample PDFs were assessed.
+The supplied screenshots show PDF hash extraction and offline dictionary testing.
+John the Ripper was used in the user's Kali environment.
+The screenshots demonstrate successful password recovery and document opening.
+
+Sensitive material intentionally omitted from this public-safe package:
+- Full crackable PDF hashes
+- Recovered passwords
+- Unredacted patient PDFs
+- Patient names, IDs, dates of birth and clinical results
+
+Reference format noted in the supplied archive: PDF Standard Security, Revision 3, 128-bit.
+This statement describes the supplied reference evidence and should not be treated as an independently verified cryptographic audit.

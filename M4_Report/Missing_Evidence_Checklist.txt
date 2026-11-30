@@ -1,0 +1,36 @@
+MEDIROZA WEEK 4 — EVIDENCE GAP CHECKLIST
+========================================
+
+Included in this reconstruction
+[✓] Current-conversation Burp HTTP-history screenshots (redacted)
+[✓] Current-conversation patient portal report-list screenshot
+[✓] Current-conversation local synthetic authentication-lab screenshots
+[✓] Current-conversation PDF hash extraction screenshots
+[✓] Current-conversation dictionary-attack / John the Ripper screenshots (passwords redacted)
+[✓] Current-conversation opened PDF screenshots (patient and clinical details redacted)
+[✓] Reference reconnaissance text outputs (clearly labelled)
+[✓] Reference M1 portal screenshots (clearly labelled)
+[✓] Reference M3 exposed-backup screenshot (clearly labelled)
+[✓] Reference aggregate payroll and shareholder analysis (no row-level data)
+[✓] Detailed Markdown, PDF and DOCX reports
+[✓] Excel evidence register and evidence index
+
+Not independently verified / recommended to replace before claiming independent execution
+[ ] Fresh timestamped DNS, Nmap, WhatWeb and HTTP-header output from the authorized lab
+[ ] A clean M1 request/response pair proving the exact authentication weakness without exposing cookies
+[ ] Independent reproduction of the M1 root cause in the approved testbed
+[ ] Fresh ExifTool output for each sample PDF
+[ ] Fresh M3 HTTP response proving backup reachability in the authorized environment
+[ ] Fresh local import and aggregate queries against the approved synthetic database backup
+[ ] Written rules of engagement / authorization document, if required by the assignment
+
+Excluded for public safety
+- Raw patient PDFs and unredacted medical details
+- Recovered PDF passwords
+- Full crackable PDF hashes
+- Session cookies, tokens and request secrets
+- Raw SQL dump and row-level employee/shareholder records
+- Any private identifiers
+
+Provenance rule
+Do not describe reference-derived files as personally captured evidence. Replace them with your own captures before making that claim.

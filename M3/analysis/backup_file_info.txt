@@ -1,0 +1,1 @@
+Backup artefact reported in supplied reference: mediroza_db_backup_2019.sql; size 6,346 bytes. Local workstation usernames, inode and timestamps omitted.

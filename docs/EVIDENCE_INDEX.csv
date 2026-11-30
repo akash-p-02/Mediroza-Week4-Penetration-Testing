@@ -1,0 +1,18 @@
+Evidence ID,Path,Description,Provenance,Redaction
+EV-01,M1/evidence/M1-03-burp-http-history.png,User screenshot: Burp HTTP history; request details redacted.,User-supplied screenshot,Yes
+EV-02,M1/evidence/M1-04-burp-patient-request.png,User screenshot: Burp request to patient portal; request details redacted.,User-supplied screenshot,Yes
+EV-03,M1/evidence/M1-01-local-authenticated-portal.png,User screenshot: local synthetic authentication success.,User-supplied screenshot,Yes
+EV-04,M1/evidence/M1-02-local-login-test.png,User screenshot: local synthetic login test page.,User-supplied screenshot,Yes
+EV-05,M1/evidence/M1-05-patient-portal-report-list.png,User screenshot: patient portal report list; no document contents.,User-supplied screenshot,Yes
+EV-06,M2/evidence/M2-01-pdf-hash-extraction.png,User screenshot: PDF hash extraction in local browser tool.,User-supplied screenshot,Yes
+EV-07,M2/evidence/M2-02-dictionary-attack-result-1.png,User screenshot: dictionary attack result; recovered password redacted.,User-supplied screenshot,Yes
+EV-08,M2/evidence/M2-03-unlocked-report-1.png,User screenshot: decrypted report view; patient and clinical details redacted.,User-supplied screenshot,Yes
+EV-09,M2/evidence/M2-04-hash-extraction-report-2.png,User screenshot: hash extraction for second PDF.,User-supplied screenshot,Yes
+EV-10,M2/evidence/M2-05-unlocked-report-2.png,User screenshot: decrypted report view; patient and clinical details redacted.,User-supplied screenshot,Yes
+EV-11,M2/evidence/M2-06-john-the-ripper-output.png,User screenshot: John the Ripper output; recovered password redacted.,User-supplied screenshot,Yes
+EV-12,M2/evidence/M2-07-dictionary-attack-result-3.png,User screenshot: password-cracker result; recovered password redacted.,User-supplied screenshot,Yes
+EV-13,M2/evidence/M2-08-unlocked-report-3.png,User screenshot: decrypted report view; patient and clinical details redacted.,User-supplied screenshot,Yes
+EV-14,M1/evidence/REF-M1-01-login-bypass.png,Reference archive screenshot: login bypass (not independently captured by user).,Supplied reference archive,Review source redaction before publication
+EV-15,M1/evidence/REF-M1-02-portal-proof.png,Reference archive screenshot: authenticated portal proof.,Supplied reference archive,Review source redaction before publication
+EV-16,M3/evidence/REF-M3-01-exposed-backup.png,Reference archive screenshot: exposed backup; provenance retained as reference.,Supplied reference archive,Review source redaction before publication
+EV-17,M2/evidence/REF-M2-01-password-cracking.png,Reference archive screenshot: password cracking evidence.,Supplied reference archive,Review source redaction before publication

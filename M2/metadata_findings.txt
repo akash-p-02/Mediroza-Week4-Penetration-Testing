@@ -1,0 +1,9 @@
+METADATA REVIEW — SUMMARY
+=========================
+The supplied reference archive includes ExifTool output for three unlocked sample PDFs.
+Common metadata fields included PDF version, author, creator, producer, subject and title.
+One reference metadata record contains an internal administrative comment indicating that a database backup had been moved to an `/old` directory.
+
+Provenance: supplied reference archive, not independently re-captured in the current conversation.
+Security implication: document metadata can disclose internal operational information.
+Recommendation: sanitize metadata and comments before documents are released externally.

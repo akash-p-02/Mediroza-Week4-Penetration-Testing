@@ -1,0 +1,39 @@
+MEDIROZA WEEK 4 — EXECUTIVE SUMMARY
+===================================
+
+Prepared by: Akash P.
+Date: 30 November 2026
+Status: Reconstructed training report; mixed user-supplied and reference-derived evidence.
+
+The supplied materials describe a multi-stage confidentiality risk involving patient-portal authentication, weak PDF password protection, PDF metadata leakage and a database backup reportedly accessible from a public web directory.
+
+CURRENT-CONVERSATION EVIDENCE
+- Burp Suite screenshots show HTTP request inspection associated with the patient portal.
+- A portal screenshot shows a report listing.
+- Screenshots show PDF hash extraction, offline dictionary/password-recovery outcomes and three opened sample PDF reports.
+- Screenshots from a separate local synthetic PHP/MariaDB lab show authentication testing and a successful authenticated portal.
+
+REFERENCE-DERIVED MATERIAL
+- DNS, Nmap, WhatWeb and HTTP header outputs.
+- Selected M1 login-bypass and M3 exposed-backup screenshots.
+- Metadata comment pointing to `/old`.
+- Aggregate payroll and shareholder statistics.
+
+PROVISIONAL FINDINGS
+F-01 Authentication bypass / SQL injection — described by reference material; root cause requires independent validation.
+F-02 Weak PDF password protection — supported by current-conversation screenshots.
+F-03 Public database backup exposure — described by reference material; current reachability requires validation.
+F-04 Employee/shareholder information exposure — described by reference aggregate analysis.
+
+RECOMMENDATIONS
+1. Remove all backups from public web roots and restrict backup storage.
+2. Use parameterized queries and test authorization at every report endpoint.
+3. Use modern password hashing and robust session management.
+4. Do not rely on weak PDF passwords as the sole access control.
+5. Sanitize document metadata before release.
+6. Review access logs and rotate any secrets exposed in historical backups.
+
+PUBLICATION SAFEGUARDS
+This package excludes recovered passwords, raw crackable hashes, unredacted patient PDFs, session cookies, raw SQL dumps and row-level personnel/shareholder data. Reference evidence is labelled as such. Written authorization was not independently reviewed.
+
+END OF SUMMARY

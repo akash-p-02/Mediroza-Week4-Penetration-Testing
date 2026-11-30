@@ -1,0 +1,23 @@
+﻿# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Operating system files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
